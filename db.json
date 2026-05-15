@@ -1,0 +1,84 @@
+{
+	"produtos": [
+		{
+			"id": "1",
+			"title": "Red Bull Energy Drink",
+			"descricao": "O energético clássico da Red Bull. Refrescante, marcante e perfeito para qualquer momento.",
+			"preco": "8.50",
+			"sabor": "Original",
+			"imagem": "redbull_original.png"
+		},
+		{
+			"id": "2",
+			"title": "Red Bull Sugarfree",
+			"descricao": "Toda a energia de Red Bull sem açúcar. Leve, refrescante e sem calorias.",
+			"preco": "9.00",
+			"sabor": "Original sem açúcar",
+			"imagem": "redbull_sugarfree.png"
+		},
+		{
+			"id": "3",
+			"title": "Red Bull Tropical Edition",
+			"descricao": "Uma combinação tropical vibrante com sabor doce e refrescante de frutas exóticas.",
+			"preco": "10.50",
+			"sabor": "Frutas Tropicais",
+			"imagem": "redbull_tropical.png"
+		},
+		{
+			"id": "4",
+			"title": "The Melancia Edition",
+			"descricao": "Edição refrescante com sabor intenso e adocicado de melancia.",
+			"preco": "10.50",
+			"sabor": "Melancia",
+			"imagem": "redbull_melancia.png"
+		},
+		{
+			"id": "5",
+			"title": "Red Bull Winter Edition",
+			"descricao": "Mistura sofisticada e marcante de pera com um toque suave de canela.",
+			"preco": "10.50",
+			"sabor": "Pera e Canela",
+			"imagem": "redbull_winter.png"
+		},
+		{
+			"id": "6",
+			"title": "Red Bull Ruby Edition",
+			"descricao": "Sabor cítrico e refrescante inspirado na toranja vermelha.",
+			"preco": "11.00",
+			"sabor": "Toranja Vermelha",
+			"imagem": "redbull_ruby.png"
+		},
+		{
+			"id": "7",
+			"title": "Red Bull Green Edition",
+			"descricao": "Energia com um sabor tropical exótico e refrescante de pitaya.",
+			"preco": "10.50",
+			"sabor": "Pitaya",
+			"imagem": "redbull_pitaya.png"
+		},
+		{
+			"id": "8",
+			"title": "Red Bull Blue Edition",
+			"descricao": "Sabor suave e levemente adocicado de mirtilo.",
+			"preco": "10.50",
+			"sabor": "Mirtilo",
+			"imagem": "redbull_mirtilo.png"
+		},
+		{
+			"id": "9",
+			"title": "Red Bull Coconut Edition",
+			"descricao": "Combinação tropical única de coco com açaí.",
+			"preco": "10.50",
+			"sabor": "Coco e Açaí",
+			"imagem": "redbull_coco.png"
+		},
+		{
+			"id": "10",
+			"title": "Red Bull The Pomelo Edition Sugarfree",
+			"descricao": "Edição sem açúcar com sabor cítrico e refrescante de pomelo rosa.",
+			"preco": "11.50",
+			"sabor": "Pomelo Rosa",
+			"imagem": "redbull_pomelo_sugarfree.png"
+		}
+	]
+}
